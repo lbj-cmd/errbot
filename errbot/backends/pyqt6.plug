@@ -1,0 +1,9 @@
+[Core]
+Name = PyQt6
+Module = pyqt6
+
+[Documentation]
+Description = PyQt6 桌面后端
+Author = Errbot 社区
+Version = 1.0
+Website = https://errbot.io
