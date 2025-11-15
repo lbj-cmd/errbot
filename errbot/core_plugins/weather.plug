@@ -1,0 +1,8 @@
+[Core]
+Name = Weather
+Module = weather
+
+[Documentation]
+Description = Weather plugin to get weather information for a city
+Author = Your Name
+Version = 1.0
